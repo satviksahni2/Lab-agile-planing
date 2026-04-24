@@ -1,7 +1,7 @@
 ---
 name: user story
 about: This template is for creating user stories
-title: ''
+title: user story
 labels: ''
 assignees: ''
 
